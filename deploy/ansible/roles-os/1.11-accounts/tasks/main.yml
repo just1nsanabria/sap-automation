@@ -43,6 +43,7 @@
 
 # Create or delete users as needed
 - name:                                "1.11 Accounts - Manage specified admin users"
+  no_log:                            true
   ansible.builtin.user:
     name:                              "{{ item.name }}"
     comment:                           "{{ item.comment | default('') }}"

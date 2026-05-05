@@ -3,6 +3,7 @@
 
 # Create ORA<SID> users for MULTI-SID Installation on Database Node.
 - name:                                "ORACLE DBLoad (sharedHome): ORA{{ sid_to_be_deployed.sid }} User creation"
+  no_log:                            true
   ansible.builtin.user:
     name:                              "ora{{ sid_to_be_deployed.sid | lower }}"
     uid:                               "{{ sid_to_be_deployed.dbsid_uid }}"
