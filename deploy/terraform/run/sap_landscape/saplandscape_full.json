@@ -91,7 +91,7 @@
     },
     "authentication": {
         "username": "azureadm",
-        "password": "SecretPassword",
+        "password": "***",
         "path_to_public_key": "sshkey.pub",
         "path_to_private_key": "sshkey"
     },

@@ -275,7 +275,7 @@ admin_users:
     groups:       ["users","adm"]
     sudoers_role: "admin_no_password"
     shell:        /bin/bash
-    password:     "some_password_string"
+    password:     "***"
     state:        present
     tier:         example
     enabled:      true
